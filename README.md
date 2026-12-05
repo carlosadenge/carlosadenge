@@ -30,7 +30,7 @@ I enjoy building practical digital solutions and continuously improving my skill
 
 | Project | Description | Live Demo |
 |---------|-------------|-----------|
-| **Flagship Project** | IYF Wecan Academy Flagship Project | [Live Site](https://github.com/JosphineMoraa/Nyumba-Link) |
+| **Flagship Project** | IYF Wecan Academy Flagship Project | [Live Site](https://nyumba-link-eta.vercel.app) |
 | **Week 3 – Tools & Workflow** | Portfolio with full Git history, terminal log, shell script & pair collaboration | [Live Site](https://carlosadenge.github.io/iyf-s12-week-03-carlosadenge) |
 | **Week 2 – CSS Mastery** | Fully responsive multi-page portfolio using Flexbox & Grid | [Live Site](https://carlosadenge.github.io/iyf-s12-week-02-carlosadenge) |
 | **Week 1 – Web Foundations** | Semantic HTML multi-page portfolio | [Live Site](https://carlosadenge.github.io/iyf-s12-week-01-carlosadenge) |
