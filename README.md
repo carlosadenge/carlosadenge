@@ -130,14 +130,6 @@ A web application that retrieves weather information using an external weather A
 
 ---
 
-### 💻 Responsive Web Portfolio
-
-A collection of web development projects demonstrating my understanding of HTML, CSS, responsive layouts, and frontend development fundamentals.
-
-- [Week 3 — Git & Collaboration](https://github.com/carlosadenge/iyf-s12-week-03-carlosadenge)
-- [Week 2 — Responsive Web Design](https://github.com/carlosadenge/iyf-s12-week-02-carlosadenge)
-
----
 
 ## 📊 GitHub Statistics
 
