@@ -96,7 +96,7 @@ Bena Online Shoes is a full-stack e-commerce application designed to provide cus
 
 `React` `Vite` `JavaScript` `Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `Cloudinary` `Brevo`
 
-🔗 **[View Source Code on GitHub](https://github.com/carlosadenge/bena-online-shoes)**
+🔗 **[View Source Code on GitHub](https://github.com/carlosadenge/bena-online-shoes)** | **[Live Website](https://bena-online-shoes-1.onrender.com/shop)**
 
 ---
 
