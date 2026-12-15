@@ -1,181 +1,141 @@
-# 👋 Hi, I'm Carlos Adenge
 
-### Full-Stack Web Developer | React | JavaScript | Node.js
 
-<p align="left">
-  <a href="https://github.com/carlosadenge">
-    <img src="https://img.shields.io/badge/GitHub-carlosadenge-181717?style=flat&logo=github" alt="GitHub"/>
-  </a>
-  <a href="mailto:carlosadenge@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/carlosadenge">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin" alt="LinkedIn"/>
-  </a>
-</p>
+\<div align="center">
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:2563EB&height=190&section=header&text=Carlos%20Adenge&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Web%20Developer&descAlignY=60&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1D4ED8,100:2563EB\&height=190\&section=header\&text=Carlos%20Adenge\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=Full-Stack%20Web%20Developer\&descAlignY=60\&descSize=18)" width="100%" />
+
+\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;React+%7C+JavaScript+%7C+Node.js;Building+real-world+web+applications;Always+learning.+Always+building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&duration=3000\&pause=1000\&color=2563EB\&center=true\&vCenter=true\&width=600\&lines=Full-Stack+Web+Developer;React+%7C+JavaScript+%7C+Node.js;Building+real-world+web+applications;Always+learning.+Always+building)." alt="Typing SVG" /> \</a>
+
+\<p>   \<a href="[https://github.com/carlosadenge](https://github.com/carlosadenge)">\<img src="[https://img.shields.io/badge/GitHub-carlosadenge-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-carlosadenge-181717?style=for-the-badge\&logo=github)" />\</a>   \<a href="[https://www.linkedin.com/in/carlosadenge](https://www.linkedin.com/in/carlosadenge)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />\</a>   \<a href="mailto\:carlosadenge\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a> \</p>
+
+\</div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-I'm a passionate Full-Stack Web Developer based in **Kenya**, interested in building practical, responsive, and user-friendly digital solutions.
+Hello! I'm **Carlos Adenge**, a developer based in Kenya with a passion for building practical, user-focused web applications.
 
-I enjoy solving problems through code, transforming ideas into functional applications, and continuously improving my technical abilities through hands-on projects.
-
-- 💻 Focused on full-stack web development.
-- 🎓 Programming training completed at IYF Wecan Academy.
-- 🌱 Continuously learning and exploring modern web technologies.
-- 🤝 Experienced with collaborative development using Git and GitHub.
-- 🎯 Interested in internships, junior developer roles, and software development opportunities.
+- 💻 Interested in full-stack web development.
+- 🚀 Building real-world applications and improving my coding skills.
+- 🤝 Open to collaboration, learning opportunities, and developer communities.
+- 🌱 Continuously exploring new technologies and better ways to build software.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Technologies & Tools
 
-### Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite" alt="Frontend technologies"/>
-</p>
+**Frontend**
 
-- HTML5 and CSS3
-- JavaScript (ES6+)
-- React.js
-- React Router
-- Responsive Web Design
-- Context API
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,vite](https://skillicons.dev/icons?i=html,css,js,react,vite)" />
+\</p>
 
-### Backend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Backend technologies"/>
-</p>
+**Backend & Database**
 
-- Node.js
-- Express.js
-- MongoDB
-- Mongoose
-- REST API Development
-- JWT Authentication
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb](https://skillicons.dev/icons?i=nodejs,express,mongodb)" />
+\</p>
 
-### Tools & Technologies
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm" alt="Development tools"/>
-</p>
+**Tools & Workflow**
 
-- Git and GitHub
-- Visual Studio Code
-- npm
-- Cloudinary
-- Brevo
-- Vitest
-- ESLint
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,npm](https://skillicons.dev/icons?i=git,github,vscode,npm)" />
+\</p>
+
+**Also working with:** React Router, Context API, REST APIs, JWT, Mongoose, Cloudinary, Brevo, Vitest and ESLint.
 
 ---
 
-## ⭐ Featured Projects
+## 🚀 Featured Projects
 
-### 🥇 Bena Online Shoes — Full-Stack E-commerce Platform
+### 1. Bena Online Shoes
 
-**My flagship individual project.**
+A full-stack e-commerce application for browsing and ordering shoes online.
 
-Bena Online Shoes is a full-stack e-commerce application designed to provide customers with an online shopping experience while giving administrators tools to manage products and orders.
+**Key features**
 
-**Key Features**
-- User registration and login.
-- Secure authentication using JSON Web Tokens.
-- Browse shoes and view product information.
-- Search products and filter by category.
-- Shopping cart with persistent local storage.
-- Customer checkout with Cash on Delivery.
+- User registration and authentication.
+- Product browsing, search and category filtering.
+- Shopping cart with persistent storage.
+- Secure checkout with Cash on Delivery.
 - Customer order history.
-- Admin dashboard for product management.
-- Product image uploads using Cloudinary.
-- Order management for administrators.
-- Email notifications using Brevo.
+- Admin product and order management.
+- Image uploads and email notifications.
 
-**Technology Stack**
+**Tech stack:** React, Vite, JavaScript, Node.js, Express, MongoDB, Mongoose, JWT, Cloudinary and Brevo.
 
-`React` `Vite` `JavaScript` `Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `Cloudinary` `Brevo`
 
-🔗 **[View Source Code on GitHub](https://github.com/carlosadenge/bena-online-shoes)** | **[Live Website](https://bena-online-shoes-1.onrender.com/shop)**
 
----
+### 2. NyumbaLink
 
-### 🏠 NyumbaLink — Collaborative Housing Platform
+A collaborative housing-related web application developed as a team project.
 
-A team-based housing platform project focused on connecting people with housing opportunities.
+- Collaborative software development using Git and GitHub.
+- Practical experience working with a shared repository and pull requests.
 
-**What I gained from this project:**
-- Collaborative software development.
-- Git branching and pull request workflows.
-- Code reviews and team coordination.
-- Working with an existing codebase.
+**Live project:** [nyumba-link-eta.vercel.app](https://nyumba-link-eta.vercel.app)
 
-**Technologies:** JavaScript, React, Git, and GitHub.
 
-🔗 [GitHub Repository](https://github.com/JosphineMoraa/Nyumba-Link) | [Live Website](https://nyumba-link-eta.vercel.app)
 
----
+### 3. Weather Application
 
-### 🌦️ Weather Application
+A web application that demonstrates working with weather information and frontend development.
 
-A web application that retrieves weather information using an external weather API.
 
-**Highlights**
-- API integration.
-- JavaScript functionality.
-- Dynamic weather information.
-- User-friendly interface.
 
-🔗 [GitHub Repository](https://github.com/carlosadenge/iyf-s12-week-06-carlosadenge) | [Live Demo](https://carlosadenge.github.io/iyf-s12-week-06-carlosadenge)
+
 
 ---
-
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=carlosadenge&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Carlos's GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carlosadenge&layout=compact&theme=github_dark&hide_border=true" alt="Most used programming languages"/>
-</p>
+\<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=carlosadenge&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak"/>
-</p>
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=carlosadenge&show_icons=true&theme=transparent&hide_border=true&title_color=2563EB&icon_color=2563EB&rank_icon=github](https://github-readme-stats.vercel.app/api?username=carlosadenge\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=2563EB\&icon_color=2563EB\&rank_icon=github)" alt="Carlos's GitHub statistics" />
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=carlosadenge&layout=compact&theme=transparent&hide_border=true&title_color=2563EB](https://github-readme-stats.vercel.app/api/top-langs/?username=carlosadenge\&layout=compact\&theme=transparent\&hide_border=true\&title_color=2563EB)" alt="Most used languages" />
+
+\<img src="[https://streak-stats.demolab.com?user=carlosadenge&theme=transparent&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=2563EB](https://streak-stats.demolab.com?user=carlosadenge\&theme=transparent\&hide_border=true\&ring=2563EB\&fire=2563EB\&currStreakLabel=2563EB)" alt="GitHub contribution streak" />
+
+\</div>
+
+---
+
+## 🐍 Contribution Activity
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/carlosadenge/carlosadenge/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/carlosadenge/carlosadenge/output/github-contribution-grid-snake.svg)" alt="Animated GitHub contribution snake" width="100%" />
+
+\</div>
 
 ---
 
 ## 🎯 Current Goals
 
-- Build more real-world full-stack applications.
-- Strengthen my knowledge of backend development and database design.
-- Improve my problem-solving and software engineering skills.
-- Contribute to open-source and collaborative projects.
+- Build and improve full-stack applications.
+- Strengthen my React and Node.js skills.
+- Write cleaner, more maintainable code.
+- Contribute to collaborative projects.
 - Grow as a professional software developer.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm open to connecting with developers, collaborating on interesting projects, and exploring opportunities in software development.
+I'm always interested in connecting with developers, collaborating on projects, and exploring new opportunities.
 
-<p align="left">
-  <a href="mailto:carlosadenge@gmail.com">
-    <img src="https://img.shields.io/badge/Email-carlosadenge%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/carlosadenge">
-    <img src="https://img.shields.io/badge/LinkedIn-Carlos%20Adenge-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/carlosadenge">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/carlosadenge](https://github.com/carlosadenge)">GitHub\</a> •
+&#x20; \<a href="[https://www.linkedin.com/in/carlosadenge](https://www.linkedin.com/in/carlosadenge)">LinkedIn\</a> •
+&#x20; \<a href="mailto\:carlosadenge\@gmail.com">Email\</a>
+\</p>
 
----
+\<div align="center">
 
-<p align="center">
-  <i>"Building, learning, and improving one project at a time."</i>
-</p>
+**"Building today. Improving every day."**
 
-<p align="center">
-  ⭐ Thank you for visiting my GitHub profile!
-</p>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2563EB,100:0F172A\&height=100\&section=footer)" width="100%" />
+
+\</div>
