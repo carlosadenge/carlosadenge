@@ -20,8 +20,6 @@
 
 I'm a passionate Full-Stack Web Developer based in **Kenya**, interested in building practical, responsive, and user-friendly digital solutions.
 
-I recently completed my programming training at **IYF Wecan Academy**, where I developed practical skills in frontend and backend development, database management, and collaborative software development.
-
 I enjoy solving problems through code, transforming ideas into functional applications, and continuously improving my technical abilities through hands-on projects.
 
 - 💻 Focused on full-stack web development.
