@@ -16,8 +16,6 @@
 
 Hello! I'm **Carlos Adenge**, a developer based in Kenya passionate about building practical, user-focused web applications.
 
-I completed programming training at **IYF Wecan Academy**, where I developed practical skills in frontend and backend web development.
-
 - 💻 Full-stack web development enthusiast.
 - 🚀 Building real-world applications.
 - 🤝 Open to collaboration and learning opportunities.
