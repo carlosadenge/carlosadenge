@@ -62,11 +62,11 @@ A collaborative housing-related web application developed as a team project.
 
 [Live Demo](https://nyumba-link-eta.vercel.app) | [GitHub Repository](https://github.com/JosphineMoraa/Nyumba-Link)
 
-### 3. Weather Application
+### 3. TicketHub
 
-A web application demonstrating frontend development and weather information.
+An event ticketing platform built for the Kenyan market. Buyers can browse events, pay using M-Pesa and receive unique QR-code tickets, while organizers manage events and gate staff validate tickets securely.
 
-[Live Demo](https://carlosadenge.github.io/iyf-s12-week-06-carlosadenge) | [GitHub Repository](https://github.com/carlosadenge/iyf-s12-week-06-carlosadenge)
+[Live Demo](https://tickethub-inky.vercel.app/) | [GitHub Repository](https://github.com/carlosadenge/tickethub)
 
 ## 📊 GitHub Statistics
 
